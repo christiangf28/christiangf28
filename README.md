@@ -11,9 +11,9 @@
 ## Projects
 
 ### 🧪 Maqui — Nursing Clinical Reasoning Simulator &nbsp; ![POC](https://img.shields.io/badge/Status-Proof%20of%20Concept-orange?style=flat)
-Web simulator that assesses clinical reasoning of nursing staff. A deterministic clinical engine, a conversational AI (Claude) that maps free text to a closed catalogue of actions, and a versioned scoring engine: the AI interprets, it never assigns the score. Two clinical scenarios, 111 automated tests, no real patient data.
+Web simulator that assesses clinical reasoning of nursing staff. A deterministic clinical engine, a versioned scoring engine and a formative report. A conversational AI layer (Claude), to map free text to a closed catalogue of actions without assigning the score, is designed and not yet built. Two clinical scenarios, 111 automated tests, no real patient data.
 
-`Claude API` `Cloudflare Workers` `JavaScript` `Automated testing` `HealthTech`
+`JavaScript` `Automated testing` `HealthTech`
 
 ---
 
@@ -24,7 +24,7 @@ Hypertension management app tracking BP, sleep, stress, activity and medication 
 
 ---
 
-### 💊 [Oztrack](https://github.com/christiangf28/oztrack) — GLP-1 Companion App &nbsp; ![Closed Beta](https://img.shields.io/badge/Android-Closed%20Beta-blue?style=flat)
+### 💊 [Semmly](https://github.com/christiangf28/semmly) — GLP-1 Companion App &nbsp; ![Closed Beta](https://img.shields.io/badge/Android-Closed%20Beta-blue?style=flat)
 Patient app for GLP-1 medication tracking — weight, symptoms, doses and nutrition — with AI coaching.
 
 `React Native` `Expo SDK 53` `TypeScript` `Supabase` `Claude API` `EAS Build`
@@ -49,6 +49,8 @@ League of Legends stats tracker with custom scoring, role-weighted grades, match
 
 | | |
 |---|---|
+| **Digital Health Advisor / Consultant** — Novacare | *Jul 2026 – Present* |
+| **Adjunct Professor** — Universidad Autónoma de Chile | *Jul 2026 – Present* |
 | **Guest Professor** — Universidad de Talca | *Jun 2025* |
 | **Clinical Nurse UPC · Acting Shift Lead** — Clínica Alemana | *2021–2023* |
 | **Clinical Nurse ICU** — Hospital Metropolitano | *2020–2021* |
@@ -85,7 +87,7 @@ League of Legends stats tracker with custom scoring, role-weighted grades, match
 
 ## Certifications
 
-Google Data Analytics · Google Cybersecurity · Python (2025–2026) · AHA ACLS · Critical Care Nursing Diploma · IAAS (120 hrs)
+Google Data Analytics Professional Certificate · Google Cybersecurity · Python (2025–2026) · Power BI (Udemy) · AHA ACLS · Critical Care Nursing Diploma · IAAS (120 hrs)
 
 ---
 
