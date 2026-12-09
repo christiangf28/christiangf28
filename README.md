@@ -3,7 +3,7 @@
 **Clinical Nurse · MSc Digital Health · Health Solutions Developer**
 
 > Clinical Nurse building health technology from Santiago, Chile.  
-> MSc Digital Health — TH Deggendorf, Germany · 5+ years in high-complexity clinical units.  
+> MSc Digital Health — TH Deggendorf, Germany · Nearly 4 years in high-complexity clinical units.  
 > Focus: designing digital tools for bedside use in LATAM healthcare.
 
 ---
@@ -17,14 +17,14 @@ Web simulator that assesses clinical reasoning of nursing staff. A deterministic
 
 ---
 
-### 🩺 [Sistola](https://github.com/christiangf28/sistola) — Blood Pressure Monitor &nbsp; ![Live](https://img.shields.io/badge/Android-Live-brightgreen?style=flat)
+### 🩺 [Sistola](https://github.com/christiangf28/sistola) — Blood Pressure Monitor &nbsp; ![Closed Beta](https://img.shields.io/badge/Android-Closed%20Beta-blue?style=flat)
 Hypertension management app tracking BP, sleep, stress, activity and medication adherence with AI-powered personalized alerts and gamification.
 
 `React Native` `Expo SDK 54` `TypeScript` `Claude API` `AsyncStorage` `EAS Build`
 
 ---
 
-### 💊 [Oztrack](https://github.com/christiangf28/oztrack) — GLP-1 Companion App &nbsp; ![Live](https://img.shields.io/badge/Android-Live-brightgreen?style=flat)
+### 💊 [Oztrack](https://github.com/christiangf28/oztrack) — GLP-1 Companion App &nbsp; ![Closed Beta](https://img.shields.io/badge/Android-Closed%20Beta-blue?style=flat)
 Patient app for GLP-1 medication tracking — weight, symptoms, doses and nutrition — with AI coaching.
 
 `React Native` `Expo SDK 53` `TypeScript` `Supabase` `Claude API` `EAS Build`
