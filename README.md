@@ -10,6 +10,13 @@
 
 ## Projects
 
+### 🧪 Maqui — Nursing Clinical Reasoning Simulator &nbsp; ![POC](https://img.shields.io/badge/Status-Proof%20of%20Concept-orange?style=flat)
+Web simulator that assesses clinical reasoning of nursing staff. A deterministic clinical engine, a conversational AI (Claude) that maps free text to a closed catalogue of actions, and a versioned scoring engine: the AI interprets, it never assigns the score. Two clinical scenarios, 111 automated tests, no real patient data.
+
+`Claude API` `Cloudflare Workers` `JavaScript` `Automated testing` `HealthTech`
+
+---
+
 ### 🩺 [Sistola](https://github.com/christiangf28/sistola) — Blood Pressure Monitor &nbsp; ![Live](https://img.shields.io/badge/Android-Live-brightgreen?style=flat)
 Hypertension management app tracking BP, sleep, stress, activity and medication adherence with AI-powered personalized alerts and gamification.
 
